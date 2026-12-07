@@ -1602,14 +1602,14 @@
         if(!r.length){list.innerHTML='<div style="background:#fff8e1;border-radius:12px;padding:18px;color:#555;">Aucune épreuve ne correspond à ces critères.</div>';return;}
         list.innerHTML=r.map(function(x){
           var meta=[x.niveau,x.matiere,x.type,x.annee].filter(function(v){return v!==undefined&&v!=='';}).map(esc).join(' · ');
-          var b='<a href="'+esc(x.fichier)+'" download style="display:inline-block;background:var(--vert);color:#fff;text-decoration:none;padding:9px 16px;border-radius:10px;font-weight:700;font-size:.9rem;">Télécharger le sujet (PDF)'+(x.taille?' · '+esc(x.taille):'')+'</a>';
-          if(x.corrige) b+=' <a href="'+esc(x.corrige)+'" download style="display:inline-block;background:#fff;color:var(--vert);border:2px solid var(--vert);text-decoration:none;padding:7px 14px;border-radius:10px;font-weight:700;font-size:.9rem;">Corrigé (PDF)</a>';
+          var b='<a href="'+esc(x.fichier)+'" download style="display:inline-block;background:var(--vert);color:#fff;text-decoration:none;padding:9px 16px;border-radius:10px;font-weight:700;font-size:.9rem;">Télécharger le sujet ('+String(x.fichier).split('.').pop().toUpperCase()+')'+(x.taille?' · '+esc(x.taille):'')+'</a>';
+          if(x.corrige) b+=' <a href="'+esc(x.corrige)+'" download style="display:inline-block;background:#fff;color:var(--vert);border:2px solid var(--vert);text-decoration:none;padding:7px 14px;border-radius:10px;font-weight:700;font-size:.9rem;">Corrigé ('+String(x.corrige).split('.').pop().toUpperCase()+')</a>';
           return '<div style="background:#fff;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.08);padding:16px 18px;margin-bottom:12px;"><div style="font-weight:800;color:#222;">'+esc(x.titre)+'</div><div style="color:#666;font-size:.88rem;margin:4px 0 12px;">'+meta+'</div><div style="display:flex;flex-wrap:wrap;gap:8px;">'+b+'</div></div>';
         }).join('');
       }
       function init(data){
         L=(data&&data.epreuves)||[];
-        L.sort(function(a,b){return (Number(b.annee)||0)-(Number(a.annee)||0)||String(a.titre).localeCompare(String(b.titre));});
+        L.sort(function(a,b){return (parseInt(b.annee)||0)-(parseInt(a.annee)||0)||String(a.titre).localeCompare(String(b.titre));});
         fill(sel.niv,'niveau');fill(sel.mat,'matiere');fill(sel.typ,'type');fill(sel.an,'annee',true);
         [q,sel.niv,sel.mat,sel.typ,sel.an].forEach(function(e){e.addEventListener('input',render);e.addEventListener('change',render);});
         render();
