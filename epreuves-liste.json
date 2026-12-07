@@ -1,22 +1,88 @@
- {
+
+{
   "epreuves": [
     {
-      "titre": "SVT BEPC 2024",
+      "titre": "SVT, 6e, Devoir 1",
+      "niveau": "6e",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": 2022,
+      "fichier": "epreuves/svt-6e-devoir1-2022.pdf"
+    },
+    {
+      "titre": "Mathématiques, 5e, Composition du 1er trimestre",
+      "niveau": "5e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": 2023,
+      "fichier": "epreuves/maths-5e-composition-t1-2023.pdf"
+    },
+    {
+      "titre": "PCT, 4e, Devoir 2",
+      "niveau": "4e",
+      "matiere": "PCT",
+      "type": "Devoir",
+      "annee": 2024,
+      "fichier": "epreuves/pct-4e-devoir2-2024.pdf"
+    },
+    {
+      "titre": "Histoire-Géographie, 3e, Composition du 2e trimestre",
+      "niveau": "3e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": 2025,
+      "fichier": "epreuves/hg-3e-composition-t2-2025.pdf"
+    },
+    {
+      "titre": "Français, 6e, Composition du 3e trimestre",
+      "niveau": "6e",
+      "matiere": "Français",
+      "type": "Composition",
+      "annee": 2026,
+      "fichier": "epreuves/francais-6e-composition-t3-2026.pdf"
+    },
+    {
+      "titre": "Anglais, 5e, Devoir 1",
+      "niveau": "5e",
+      "matiere": "Anglais",
+      "type": "Devoir",
+      "annee": 2027,
+      "fichier": "epreuves/anglais-5e-devoir1-2027.pdf"
+    },
+    {
+      "titre": "ECM, 4e, Devoir 1",
+      "niveau": "4e",
+      "matiere": "ECM",
+      "type": "Devoir",
+      "annee": 2022,
+      "fichier": "epreuves/ecm-4e-devoir1-2022.pdf"
+    },
+    {
+      "titre": "BEPC SVT",
       "niveau": "3e",
       "matiere": "SVT",
       "type": "BEPC",
       "annee": 2024,
-      "fichier": "epreuves/svt-bepc-2024.pdf",
-      "corrige": "epreuves/svt-bepc-2024-corrige.pdf",
-      "taille": "1,2 Mo"
+      "fichier": "epreuves/bepc-svt-2024.pdf",
+      "corrige": "epreuves/bepc-svt-2024-corrige.pdf"
     },
     {
-      "titre": "Mathématiques, composition du 1er trimestre",
-      "niveau": "Tle",
+      "titre": "BEPC Mathématiques",
+      "niveau": "3e",
       "matiere": "Mathématiques",
-      "type": "Composition",
+      "type": "BEPC",
       "annee": 2025,
-      "fichier": "epreuves/maths-tle-t1-2025.pdf"
+      "fichier": "epreuves/bepc-maths-2025.pdf",
+      "corrige": "epreuves/bepc-maths-2025-corrige.pdf"
+    },
+    {
+      "titre": "BEPC Français",
+      "niveau": "3e",
+      "matiere": "Français",
+      "type": "BEPC",
+      "annee": 2023,
+      "fichier": "epreuves/bepc-francais-2023.pdf",
+      "corrige": "epreuves/bepc-francais-2023-corrige.pdf"
     }
   ]
 }
