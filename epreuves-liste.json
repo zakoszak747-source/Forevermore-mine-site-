@@ -25,6 +25,38 @@
       "annee": 2024,
       "fichier": "epreuves/pct-4e-devoir2-2024.pdf"
     },
+      {
+    "titre": "PCT, 6e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+    "niveau": "6e",
+    "matiere": "PCT",
+    "type": "Composition",
+    "annee": "2026-2027",
+    "fichier": "epreuves/SUJET_PCT_6e_CRPT.pdf"
+  },
+  {
+    "titre": "PCT, 5e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+    "niveau": "5e",
+    "matiere": "PCT",
+    "type": "Composition",
+    "annee": "2026-2027",
+    "fichier": "epreuves/SUJET_PCT_5e_CRPT.pdf"
+  },
+  {
+    "titre": "PCT, 4e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+    "niveau": "4e",
+    "matiere": "PCT",
+    "type": "Composition",
+    "annee": "2026-2027",
+    "fichier": "epreuves/SUJET_PCT_4e_CRPT.pdf"
+  },
+  {
+    "titre": "PCT, 3e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+    "niveau": "3e",
+    "matiere": "PCT",
+    "type": "Composition",
+    "annee": "2026-2027",
+    "fichier": "epreuves/SUJET_PCT_3e_CRPT.pdf"
+  },
     {
       "titre": "Histoire-Géographie, 3e, Composition du 2e trimestre",
       "niveau": "3e",
