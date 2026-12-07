@@ -1,3 +1,22 @@
-{
-  "epreuves": []
+ {
+  "epreuves": [
+    {
+      "titre": "SVT BEPC 2024",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "BEPC",
+      "annee": 2024,
+      "fichier": "epreuves/svt-bepc-2024.pdf",
+      "corrige": "epreuves/svt-bepc-2024-corrige.pdf",
+      "taille": "1,2 Mo"
+    },
+    {
+      "titre": "Mathématiques, composition du 1er trimestre",
+      "niveau": "Tle",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": 2025,
+      "fichier": "epreuves/maths-tle-t1-2025.pdf"
+    }
+  ]
 }
