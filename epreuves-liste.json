@@ -2,15 +2,47 @@
 {
   "epreuves": [
     {
-      "titre": "SVT, 6e, Devoir 1",
-      "niveau": "6e",
+      "titre": "CR1erT PL-EST SVT 3e",
+      "niveau": "3e",
       "matiere": "SVT",
-      "type": "Devoir",
-      "annee": 2022,
-      "fichier": "epreuves/svt-6e-devoir1-2022.pdf"
+      "type": "Composition",
+      "annee": 2026-2027,
+      "fichier": "epreuves/CR1erT PL-EST SVT 3e.pdf"
     },
     {
-      "titre": "Mathématiques, 5e, Composition du 1er trimestre",
+      "titre": "",CRPT GL SVT 3ème 2026-2027
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": 2026-2027,
+      "fichier": "epreuves/CRPT GL SVT 3ème 2026-2027.pdf"
+    },
+    {
+      "titre": "Epreuve_SVT_3e.docx",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": 2026-2027,
+      "fichier": "epreuves/Epreuve_SVT_3e.docx"
+    },
+    {
+      "titre": "CR1erT PL-EST SVT 4e",
+      "niveau": "4e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": 2026-2027,
+      "fichier": "epreuves/CR1erT PL-EST SVT 4e.pdf"
+    },
+    {
+      "titre": "Epreuve_SVT_4e.docx",
+      "niveau": "4e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": 2026-2027,
+      "fichier": "epreuves/Epreuve_SVT_4e.docx"
+    },
+    {
+      "titre": "Mathématiques, 5e, Composition du trimestre",
       "niveau": "5e",
       "matiere": "Mathématiques",
       "type": "Composition",
