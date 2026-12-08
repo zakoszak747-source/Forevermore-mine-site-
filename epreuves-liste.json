@@ -54,7 +54,7 @@
       "matiere": "SVT",
       "type": "Composition",
       "annee": "2026-2027",
-      "fichier": "epreuves/CRPT_GL_SVT_3ème_2026-2027.pdf"
+      "fichier": "epreuves/CRPT_GL_SVT_3eme_2026-2027.pdf"
     },
     {
       "titre": "SVT, 3e, Composition du 1er trimestre (DRE Plateaux-Est), version Word",
@@ -78,8 +78,8 @@
       "matiere": "SVT",
       "type": "Composition",
       "annee": "2025-2026",
-      "fichier": "epreuves/CRPT_2025-2026_SVT_6è.docx",
-      "corrige": "epreuves/DRE_Savanes_CRPT_SVT_Corrigé_type_6e.docx"
+      "fichier": "epreuves/CRPT_2025-2026_SVT_6e.docx",
+      "corrige": "epreuves/DRE_Savanes_CRPT_SVT_Corrige_type_6e.docx"
     },
     {
       "titre": "SVT, 5e, Composition régionale du 1er trimestre (DRE Savanes)",
@@ -87,8 +87,8 @@
       "matiere": "SVT",
       "type": "Composition",
       "annee": "2025-2026",
-      "fichier": "epreuves/CRPT_2025-2026_SVT_5è.docx",
-      "corrige": "epreuves/DRE_Savanes_CRPT_Corrigé_type_SVT_5e.docx"
+      "fichier": "epreuves/CRPT_2025-2026_SVT_5e.docx",
+      "corrige": "epreuves/DRE_Savanes_CRPT_Corrige_type_SVT_5e.docx"
     },
     {
       "titre": "SVT, 4e, Composition régionale du 1er trimestre (DRE Savanes)",
@@ -96,7 +96,7 @@
       "matiere": "SVT",
       "type": "Composition",
       "annee": "2025-2026",
-      "fichier": "epreuves/CRPT_2025-2026_SVT_4è.docx"
+      "fichier": "epreuves/CRPT_2025-2026_SVT_4e.docx"
     },
     {
       "titre": "SVT, 3e, Composition régionale du 1er trimestre (DRE Savanes)",
@@ -104,8 +104,8 @@
       "matiere": "SVT",
       "type": "Composition",
       "annee": "2025-2026",
-      "fichier": "epreuves/CRPT_2025-2026_SVT_3è.docx",
-      "corrige": "epreuves/DRE_Savanes_CRPT_SVT_Corrigé_type_3e.docx"
+      "fichier": "epreuves/CRPT_2025-2026_SVT_3e.docx",
+      "corrige": "epreuves/DRE_Savanes_CRPT_SVT_Corrige_type_3e.docx"
     },
     {
       "titre": "PCT, 4e, Devoir surveillé 1",
@@ -113,7 +113,7 @@
       "matiere": "PCT",
       "type": "Devoir",
       "annee": "2025-2026",
-      "fichier": "epreuves/DEVOIR_SURVEILLE_OCT_25_PCT_4__èm.docx"
+      "fichier": "epreuves/DEVOIR_SURVEILLE_OCT_25_PCT_4__em.docx"
     },
     {
       "titre": "PCT, 4e, Composition régionale du 2e trimestre, avec corrigé (DRE Plateaux-Ouest)",
@@ -129,7 +129,7 @@
       "matiere": "SVT",
       "type": "Composition",
       "annee": "2024-2025",
-      "fichier": "epreuves/DRE_PLO_corrigé_type_SVT2ndeS_2e_SE24-25_100652.pdf"
+      "fichier": "epreuves/DRE_PLO_corrige_type_SVT2ndeS_2e_SE24-25_100652.pdf"
     },
     {
       "titre": "SVT, Tle C4, Composition régionale du 2e semestre, corrigé type (DRE Plateaux-Ouest)",
@@ -137,7 +137,7 @@
       "matiere": "SVT",
       "type": "Composition",
       "annee": "2024-2025",
-      "fichier": "epreuves/DRE_PLO_corrigé_typeSVT_TC4_2e_SE_24-25_100656.pdf"
+      "fichier": "epreuves/DRE_PLO_corrige_typeSVT_TC4_2e_SE_24-25_100656.pdf"
     },
     {
       "titre": "BEPC 2025, session normale, Mathématiques",
@@ -145,7 +145,7 @@
       "matiere": "Mathématiques",
       "type": "BEPC",
       "annee": "2025",
-      "fichier": "epreuves/BEPC_2025_MATHÉMATIQUES.pdf"
+      "fichier": "epreuves/BEPC_2025_MATHEMATIQUES.pdf"
     },
     {
       "titre": "BEPC 2025, session normale, SVT",
@@ -177,7 +177,7 @@
       "matiere": "SVT",
       "type": "BEPC blanc",
       "annee": "2024-2025",
-      "fichier": "epreuves/BEPC_Blanc_zone_amadahomé_2025.pdf"
+      "fichier": "epreuves/BEPC_Blanc_zone_amadahome_2025.pdf"
     },
     {
       "titre": "BEPC blanc interne, Mathématiques (zone Amadahomé)",
@@ -185,7 +185,7 @@
       "matiere": "Mathématiques",
       "type": "BEPC blanc",
       "annee": "2024-2025",
-      "fichier": "epreuves/BEPC_Blanc_math_zone_amadahomé_2025.pdf"
+      "fichier": "epreuves/BEPC_Blanc_math_zone_amadahome_2025.pdf"
     },
     {
       "titre": "BEPC blanc, PCT (zone Amadahomé)",
@@ -193,7 +193,7 @@
       "matiere": "PCT",
       "type": "BEPC blanc",
       "annee": "2024-2025",
-      "fichier": "epreuves/BEPC_blanc_pct_zone_amadahomé.pdf"
+      "fichier": "epreuves/BEPC_blanc_pct_zone_amadahome.pdf"
     }
   ]
 }
