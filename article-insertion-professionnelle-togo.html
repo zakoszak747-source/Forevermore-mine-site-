@@ -1475,7 +1475,16 @@
             0%   { transform: translateX(100vw); }
             100% { transform: translateX(-100%); }
         }
-    </style>
+    
+        /* Statistiques de l'accueil : une seule ligne, couleurs sobres */
+        .stats-bar { display:flex; flex-wrap:nowrap; justify-content:center; align-items:stretch; gap:0; padding:26px 10px; background:#0f2a24; border-top:1px solid rgba(255,255,255,.08); border-bottom:3px solid #c9a227; }
+        .stat-card { flex:1 1 0; min-width:0; background:transparent; border:none; border-radius:0; padding:6px 4px; text-align:center; }
+        .stat-card + .stat-card { border-left:1px solid rgba(255,255,255,.18); }
+        .stat-card:hover { transform:none; border-color:transparent; }
+        .stat-card .num { white-space:nowrap; font-size:clamp(.98rem,4.6vw,2.3rem); font-weight:800; color:#e6c15a; background:none; -webkit-background-clip:border-box; background-clip:border-box; -webkit-text-fill-color:#e6c15a; letter-spacing:.5px; }
+        .stat-card p { color:#d5dedb; font-size:clamp(.56rem,2.2vw,.88rem); margin-top:4px; line-height:1.3; }
+        @media (max-width:340px){ .stat-card p { font-size:.5rem; } }
+</style>
 <style>
 #chat-box{width:min(340px,calc(100vw - 24px));right:12px;bottom:158px;max-height:calc(100vh - 190px);max-height:calc(100dvh - 190px)}
 #chat-btn{right:14px}
@@ -1646,7 +1655,7 @@
 </ul>
         </article>
         <aside class="article-author"><strong>Honoré Yaovi</strong>, enseignant de SVT à Kamina (Togo) et créateur de AYH BELIEVE IN GOD. Une question, une correction ou une idée d'article ? <a href="contact.html">Écrivez-nous</a>.</aside>
-        <section class="related" aria-label="Articles liés"><h2>À lire aussi</h2><ul><li><a href="article-test-groupe-sanguin-comment-ca-marche.html">Comment fait-on le test du groupe sanguin ? Explication simple, étape par étape</a></li><li><a href="article-compost-dechets-de-cuisine.html">Faire son compost avec des déchets de cuisine</a></li><li><a href="article-machiavel-le-prince-comprendre.html">Machiavel et « Le Prince » : comprendre une œuvre célèbre</a></li></ul>
+        <section class="related" aria-label="Articles liés"><h2>À lire aussi</h2><ul><li><a href="article-heredite-groupes-sanguins-6-generations.html">L'hérédité des groupes sanguins : suivre une famille sur six générations</a></li><li><a href="article-transfusion-rhesus-positif-vers-rhesus-negatif.html">Sang Rhésus positif donné à une personne Rhésus négatif : quelles conséquences ?</a></li><li><a href="article-test-groupe-sanguin-comment-ca-marche.html">Comment fait-on le test du groupe sanguin ? Explication simple, étape par étape</a></li></ul>
         <p><a class="btn btn-vert" style="text-decoration:none;display:inline-block;" href="blog.html">Tous les articles : Blog</a></p></section>
     </main>
 
