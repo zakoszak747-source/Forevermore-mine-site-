@@ -263,6 +263,150 @@
       "type": "Composition",
       "annee": "2025-2026",
       "fichier": "epreuves/DRE_PLO_svt_4e_corrigétype_2etri_034522.docx"
+    },
+    {
+      "titre": "Mathématiques, concours d'entrée dans les lycées scientifiques du Togo 2024",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "Concours",
+      "annee": "2024",
+      "fichier": "epreuves/concours_du_lycée_scientifique_maths.pdf"
+    },
+    {
+      "titre": "PCT, concours d'entrée dans les lycées scientifiques du Togo 2024",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Concours",
+      "annee": "2024",
+      "fichier": "epreuves/concours_du_lycée_scientifique_PCT.pdf"
+    },
+    {
+      "titre": "SVT, 1ere A4, Composition régionale du 1er semestre (DRE Centrale)",
+      "niveau": "1ere A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS-RC_2024-2025_SUJET__SVT_1_re_A4.docx"
+    },
+    {
+      "titre": "SVT, 1ere A4, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "1ere A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DRE_PL.docx"
+    },
+    {
+      "titre": "SVT, 1ere C4, Devoir du 2e semestre, mars 2025 (Lycée Kanté, DRE Kara)",
+      "niveau": "1ere C4",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DST_1C4.docx"
+    },
+    {
+      "titre": "Mathématiques, 3e, Composition régionale du 1er trimestre, sujet et corrigé (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_2025-2026_Maths_3e_sujet_et_corrigé.pdf"
+    },
+    {
+      "titre": "Mathématiques, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_DRE-PLO_MATHS_3è_2025-2026.pdf"
+    },
+    {
+      "titre": "Mathématiques, 5e, Composition du 1er trimestre (IESG Kpalimé, DRE Plateaux-Ouest)",
+      "niveau": "5e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_DRE-PLO_MATHS_5è_2025-2026.pdf"
+    },
+    {
+      "titre": "Mathématiques, 6e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "6e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_DRE-PLO_MATHS_6è_2025-2026.pdf"
+    },
+    {
+      "titre": "PCT, 3e, Composition du 1er trimestre (IESG Kpalimé, DRE Plateaux-Ouest)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_DRE-PLO_PCT_3è.pdf"
+    },
+    {
+      "titre": "PCT, 3e, Composition du 1er trimestre (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_PCT_3e_2025-2026.docx"
+    },
+    {
+      "titre": "PCT, 5e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "5e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_PCT_5è_2025_-_2026.docx"
+    },
+    {
+      "titre": "PCT, 6e, 5e et 4e, Composition régionale du 3e trimestre (DRE Plateaux-Est)",
+      "niveau": "6e, 5e, 4e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRTT_PCT_6è_5è_et_4è_PLATEAUX-EST_.pdf"
+    },
+    {
+      "titre": "PCT, 4e, Composition régionale du 2e trimestre (DRE Maritime)",
+      "niveau": "4e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DRE_M_COMPO_PCT__4e_2e_trim.pdf"
+    },
+    {
+      "titre": "Mathématiques, 6e, Composition régionale du 2e trimestre (DRE Kara)",
+      "niveau": "6e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2022-2023",
+      "fichier": "epreuves/Maths_6è-1.pdf"
+    },
+    {
+      "titre": "BEPC 2023, Mathématiques",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "BEPC",
+      "annee": "2023",
+      "fichier": "epreuves/MATH_BEPC_TOGO_2023__3_.pdf"
+    },
+    {
+      "titre": "BEPC 2026, session normale, Mathématiques",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "BEPC",
+      "annee": "2026",
+      "fichier": "epreuves/Maths_BEPC_JUIN_2026.pdf"
+    },
+    {
+      "titre": "Mathématiques, série A4, BAC blanc harmonisé 2026",
+      "niveau": "Tle A4",
+      "matiere": "Mathématiques",
+      "type": "BAC blanc",
+      "annee": "2026",
+      "fichier": "epreuves/MATHS_A4__BAC_BLANC_HARMONISE_2026.pdf"
     }
   ]
 }
