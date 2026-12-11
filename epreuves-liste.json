@@ -407,6 +407,151 @@
       "type": "BAC blanc",
       "annee": "2026",
       "fichier": "epreuves/MATHS_A4__BAC_BLANC_HARMONISE_2026.pdf"
+    },
+    {
+      "titre": "SVT, 6e, Composition régionale du 1er trimestre (DRE Maritime)",
+      "niveau": "6e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/Compo_DRE-M_SVT_1er_Trim.pdf"
+    },
+    {
+      "titre": "PCT et SVT, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Est)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/SVT_-_PCT_CRPT_DRE-PE_2026-2027.pdf"
+    },
+    {
+      "titre": "SVT, Tle D, Devoir du 1er semestre (Lycée Lomé Port)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": "2024-2025",
+      "fichier": "epreuves/Devoir_SVT_Tle_D_2024-2025.docx"
+    },
+    {
+      "titre": "SVT, 1ere A4, Devoir du 1er semestre, décembre 2023 (Lycée Niamtougou, DRE Kara)",
+      "niveau": "1ere A4",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": "2023-2024",
+      "fichier": "epreuves/Devoir_1er_A_pdf.pdf"
+    },
+    {
+      "titre": "SVT, Tle D et Tle C4, Devoir surveillé du 1er semestre (Lycée Avédji Elavagnon)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": "2024-2025",
+      "fichier": "epreuves/Devoir_semestre_1_SVT_TD_et_TC4__2024-2025.docx"
+    },
+    {
+      "titre": "SVT, 1ere D, Composition régionale du 1er semestre (DRE Plateaux-Ouest)",
+      "niveau": "1ere D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_PREMIERE_D.docx"
+    },
+    {
+      "titre": "SVT, 1ere C4, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "1ere C4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_1C4_CRPS_25_PLE.docx"
+    },
+    {
+      "titre": "SVT, 1ere D, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "1ere D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_1D_CRPS_25_PLE.docx"
+    },
+    {
+      "titre": "SVT, 2nde A4, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "2nde A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_2nde_A4_CRPS_25_PLE.pdf"
+    },
+    {
+      "titre": "SVT, 2nde CD, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "2nde CD",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_2nde_CD_CRPS_25_PLE.pdf"
+    },
+    {
+      "titre": "SVT, Tle A4, Composition régionale du 1er semestre (DRE Plateaux-Est), avec corrigé proposé",
+      "niveau": "Tle A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_TA4_CRPS_PLE.pdf",
+      "corrige": "epreuves/SVT_TA4_CORRIGE_CRPS_24_25_PLE.docx"
+    },
+    {
+      "titre": "SVT, Tle C4, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "Tle C4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_TC4_CRPS_PLE.pdf"
+    },
+    {
+      "titre": "SVT, Tle D, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_TD_CRPS_25_PLE.docx"
+    },
+    {
+      "titre": "SVT, 1ere A4, Composition du 1er semestre (DRE Grand Lomé)",
+      "niveau": "1ere A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_1ere_A4.pdf"
+    },
+    {
+      "titre": "SVT, Tle A4, Composition du 1er semestre (DRE Grand Lomé)",
+      "niveau": "Tle A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_TA4.pdf"
+    },
+    {
+      "titre": "SVT, Tle C4, Composition du 1er semestre (DRE Grand Lomé)",
+      "niveau": "Tle C4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_TC4__.pdf"
+    },
+    {
+      "titre": "SVT, Tle D, Composition régionale du 1er semestre (DRE Savanes)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_TS.pdf"
+    },
+    {
+      "titre": "SVT, Tle D, Composition du 1er semestre (DRE Grand Lomé)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_Tle_D_.pdf"
     }
   ]
 }
