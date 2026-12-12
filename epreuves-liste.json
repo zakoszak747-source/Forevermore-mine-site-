@@ -552,6 +552,70 @@
       "type": "Composition",
       "annee": "2024-2025",
       "fichier": "epreuves/CRPS_SVT_Tle_D_.pdf"
+    },
+    {
+      "titre": "ECM, 6e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "6e",
+      "matiere": "ECM",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT__SUJET_ECM_6e__2026-2027.docx"
+    },
+    {
+      "titre": "ECM, 5e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "5e",
+      "matiere": "ECM",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_ECM_5è_2026-2027.docx"
+    },
+    {
+      "titre": "ECM, 4e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "4e",
+      "matiere": "ECM",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_ECM_4è_2026-2027.docx"
+    },
+    {
+      "titre": "ECM, 3e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "ECM",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT__SUJET__ECM_3e__26-27.docx"
+    },
+    {
+      "titre": "Histoire-Géographie, 6e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "6e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT__SUJET__HG_6e__2026-2027.docx"
+    },
+    {
+      "titre": "Histoire-Géographie, 5e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "5e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_HG_5e_2026-2027.docx"
+    },
+    {
+      "titre": "Histoire-Géographie, 4e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "4e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_HG_4e_2026-2027.docx"
+    },
+    {
+      "titre": "Histoire-Géographie, 3e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT__SUJET__HG__3e__2026-2027.docx"
     }
   ]
 }
