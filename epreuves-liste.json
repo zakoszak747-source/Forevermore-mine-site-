@@ -1,3 +1,621 @@
 {
-  "epreuves": []
+  "epreuves": [
+    {
+      "titre": "PCT, 6e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "6e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/SUJET_PCT_6e_CRPT.pdf"
+    },
+    {
+      "titre": "PCT, 5e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "5e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/SUJET_PCT_5e_CRPT.pdf"
+    },
+    {
+      "titre": "PCT, 4e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "4e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/SUJET_PCT_4e_CRPT.pdf"
+    },
+    {
+      "titre": "PCT, 3e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/SUJET_PCT_3e_CRPT.pdf"
+    },
+    {
+      "titre": "SVT, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Est)",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CR1erT_PL-EST_SVT_3e.pdf"
+    },
+    {
+      "titre": "SVT, 4e, Composition régionale du 1er trimestre (DRE Plateaux-Est)",
+      "niveau": "4e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CR1erT_PL-EST_SVT_4e.pdf"
+    },
+    {
+      "titre": "SVT, 3e, Composition du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_GL_SVT_3eme_2026-2027.pdf"
+    },
+    {
+      "titre": "SVT, 3e, Composition du 1er trimestre (DRE Plateaux-Est), version Word",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/Epreuve_SVT_3e_saisie_fidele.docx"
+    },
+    {
+      "titre": "SVT, 4e, Composition du 1er trimestre (DRE Plateaux-Est), version Word",
+      "niveau": "4e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/Epreuve_SVT_4e_saisie_fidele.docx"
+    },
+    {
+      "titre": "SVT, 6e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "6e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_2025-2026_SVT_6e.docx",
+      "corrige": "epreuves/DRE_Savanes_CRPT_SVT_Corrige_type_6e.docx"
+    },
+    {
+      "titre": "SVT, 5e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "5e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_2025-2026_SVT_5e.docx",
+      "corrige": "epreuves/DRE_Savanes_CRPT_Corrige_type_SVT_5e.docx"
+    },
+    {
+      "titre": "SVT, 4e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "4e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_2025-2026_SVT_4e.docx",
+      "corrige": "epreuves/DRE_Savanes_CRPT_Corrigé_type_SVT_4e.docx"
+    },
+    {
+      "titre": "SVT, 3e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_2025-2026_SVT_3e.docx",
+      "corrige": "epreuves/DRE_Savanes_CRPT_SVT_Corrige_type_3e.docx"
+    },
+    {
+      "titre": "PCT, 4e, Devoir surveillé 1",
+      "niveau": "4e",
+      "matiere": "PCT",
+      "type": "Devoir",
+      "annee": "2025-2026",
+      "fichier": "epreuves/DEVOIR_SURVEILLE_OCT_25_PCT_4__em.docx"
+    },
+    {
+      "titre": "PCT, 4e, Composition régionale du 2e trimestre, avec corrigé (DRE Plateaux-Ouest)",
+      "niveau": "4e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/PCT_.pdf"
+    },
+    {
+      "titre": "SVT, 2nde CD, Composition régionale du 2e semestre, corrigé type (DRE Plateaux-Ouest)",
+      "niveau": "2nde",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DRE_PLO_corrige_type_SVT2ndeS_2e_SE24-25_100652.pdf"
+    },
+    {
+      "titre": "SVT, Tle C4, Composition régionale du 2e semestre, corrigé type (DRE Plateaux-Ouest)",
+      "niveau": "Tle",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DRE_PLO_corrige_typeSVT_TC4_2e_SE_24-25_100656.pdf"
+    },
+    {
+      "titre": "BEPC 2025, session normale, Mathématiques",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "BEPC",
+      "annee": "2025",
+      "fichier": "epreuves/BEPC_2025_MATHEMATIQUES.pdf"
+    },
+    {
+      "titre": "BEPC 2025, session normale, SVT",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "BEPC",
+      "annee": "2025",
+      "fichier": "epreuves/BEPC_2025_SVT.pdf"
+    },
+    {
+      "titre": "BEPC blanc n°1, SVT, du 12 au 14 février 2025 (DRE Centrale, Sokodé)",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "BEPC blanc",
+      "annee": "2024-2025",
+      "fichier": "epreuves/BEPC_BLANC_DU_12_AU_14_FEVRIER_2025.docx"
+    },
+    {
+      "titre": "BEPC blanc, SVT, mai 2025 (DRE Centrale, Sotouboua)",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "BEPC blanc",
+      "annee": "2024-2025",
+      "fichier": "epreuves/BEPC_BLANC_MAI_2025_SVT.pdf"
+    },
+    {
+      "titre": "BEPC blanc, SVT (zone pédagogique Amadahomé)",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "BEPC blanc",
+      "annee": "2024-2025",
+      "fichier": "epreuves/BEPC_Blanc_zone_amadahome_2025.pdf"
+    },
+    {
+      "titre": "BEPC blanc interne, Mathématiques (zone Amadahomé)",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "BEPC blanc",
+      "annee": "2024-2025",
+      "fichier": "epreuves/BEPC_Blanc_math_zone_amadahome_2025.pdf"
+    },
+    {
+      "titre": "BEPC blanc, PCT (zone Amadahomé)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "BEPC blanc",
+      "annee": "2024-2025",
+      "fichier": "epreuves/BEPC_blanc_pct_zone_amadahome.pdf"
+    },
+    {
+      "titre": "Français, 6e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "6e",
+      "matiere": "Français",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/6e_FR_Sujet_CR_1er_TRIM_2026-2027_DRE_GL.pdf",
+      "corrige": "epreuves/6e_FR_Corrigé-type_CR_1er_Trim_2026-2027_DRE_GL.pdf"
+    },
+    {
+      "titre": "Français, 5e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "5e",
+      "matiere": "Français",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/5e_FR_Sujet_CR_1er_Trim_2026-2027_DRE_GL.pdf",
+      "corrige": "epreuves/5e_FR_Corrigé-type_CR_1er_Trim_2026-2027_DRE_GL.pdf"
+    },
+    {
+      "titre": "Français, 4e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "4e",
+      "matiere": "Français",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/4e_FR_Sujet_CR_1er_Trim_2026-2027_DRE_GL.pdf",
+      "corrige": "epreuves/4e_FR_Corrigé-type_CR_1er_Trim_2026-2027_DRE_GL.pdf"
+    },
+    {
+      "titre": "Français, 3e, Composition régionale du 1er trimestre (DRE Grand Lomé)",
+      "niveau": "3e",
+      "matiere": "Français",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/3e_ FR_Sujet_CR 1er Trim 2026-2027_DRE GL.pdf",
+      "corrige": "epreuves/3e_FR_Corrigé-type_CR_1er_Trim_2026-2027_DRE_GL.pdf"
+    },
+    {
+      "titre": "PCT, 6e, Composition régionale du 1er trimestre (DRE Maritime)",
+      "niveau": "6e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/DRE_M__CR1T_PCT_6e_25-26.pdf"
+    },
+    {
+      "titre": "PCT, 5e, Composition régionale du 2e trimestre (DRE Maritime)",
+      "niveau": "5e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DRE_M_CR2T_PCT_5e_2024_2025__revue_.pdf"
+    },
+    {
+      "titre": "SVT, 6e, Composition régionale du 2e trimestre, corrigé type (DRE Plateaux-Ouest)",
+      "niveau": "6e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/DRE_PLO_corrigé_type_svt6e_2etri25-26_033822.docx"
+    },
+    {
+      "titre": "SVT, 4e, Composition régionale du 2e trimestre, corrigé type (DRE Plateaux-Ouest)",
+      "niveau": "4e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/DRE_PLO_svt_4e_corrigétype_2etri_034522.docx"
+    },
+    {
+      "titre": "Mathématiques, concours d'entrée dans les lycées scientifiques du Togo 2024",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "Concours",
+      "annee": "2024",
+      "fichier": "epreuves/concours_du_lycée_scientifique_maths.pdf"
+    },
+    {
+      "titre": "PCT, concours d'entrée dans les lycées scientifiques du Togo 2024",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Concours",
+      "annee": "2024",
+      "fichier": "epreuves/concours_du_lycee_scientifique_PCT.pdf"
+    },
+    {
+      "titre": "SVT, 1ere A4, Composition régionale du 1er semestre (DRE Centrale)",
+      "niveau": "1ere A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS-RC_2024-2025_SUJET__SVT_1_re_A4.docx"
+    },
+    {
+      "titre": "SVT, 1ere A4, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "1ere A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DRE_PL.docx"
+    },
+    {
+      "titre": "SVT, 1ere C4, Devoir du 2e semestre, mars 2025 (Lycée Kanté, DRE Kara)",
+      "niveau": "1ere C4",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DST_1C4.docx"
+    },
+    {
+      "titre": "Mathématiques, 3e, Composition régionale du 1er trimestre, sujet et corrigé (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_2025-2026_Maths_3e_sujet_et_corrigé.pdf"
+    },
+    {
+      "titre": "Mathématiques, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_DRE-PLO_MATHS_3è_2025-2026.pdf"
+    },
+    {
+      "titre": "Mathématiques, 5e, Composition du 1er trimestre (IESG Kpalimé, DRE Plateaux-Ouest)",
+      "niveau": "5e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_DRE-PLO_MATHS_5è_2025-2026.pdf"
+    },
+    {
+      "titre": "Mathématiques, 6e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "6e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_DRE-PLO_MATHS_6è_2025-2026.pdf"
+    },
+    {
+      "titre": "PCT, 3e, Composition du 1er trimestre (IESG Kpalimé, DRE Plateaux-Ouest)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_DRE-PLO_PCT_3è.pdf"
+    },
+    {
+      "titre": "PCT, 3e, Composition du 1er trimestre (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_PCT_3e_2025-2026.docx"
+    },
+    {
+      "titre": "PCT, 5e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "5e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2025-2026",
+      "fichier": "epreuves/CRPT_PCT_5è_2025_-_2026.docx"
+    },
+    {
+      "titre": "PCT, 6e, 5e et 4e, Composition régionale du 3e trimestre (DRE Plateaux-Est)",
+      "niveau": "6e, 5e, 4e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRTT_PCT_6e_5e_et_4e_PLATEAUX-EST.pdf"
+    },
+    {
+      "titre": "PCT, 4e, Composition régionale du 2e trimestre (DRE Maritime)",
+      "niveau": "4e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/DRE_M_COMPO_PCT__4e_2e_trim.pdf"
+    },
+    {
+      "titre": "Mathématiques, 6e, Composition régionale du 2e trimestre (DRE Kara)",
+      "niveau": "6e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2022-2023",
+      "fichier": "epreuves/Maths_6-1.pdf"
+    },
+    {
+      "titre": "BEPC 2023, Mathématiques",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "BEPC",
+      "annee": "2023",
+      "fichier": "epreuves/MATH_BEPC_TOGO_2023__3_.pdf"
+    },
+    {
+      "titre": "BEPC 2026, session normale, Mathématiques",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "BEPC",
+      "annee": "2026",
+      "fichier": "epreuves/Maths_BEPC_JUIN_2026.pdf"
+    },
+    {
+      "titre": "Mathématiques, série A4, BAC blanc harmonisé 2026",
+      "niveau": "Tle A4",
+      "matiere": "Mathématiques",
+      "type": "BAC blanc",
+      "annee": "2026",
+      "fichier": "epreuves/MATHS_A4__BAC_BLANC_HARMONISE_2026.pdf"
+    },
+    {
+      "titre": "SVT, 6e, Composition régionale du 1er trimestre (DRE Maritime)",
+      "niveau": "6e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/Compo_DRE-M_SVT_1er_Trim.pdf"
+    },
+    {
+      "titre": "PCT et SVT, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Est)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/SVT_-_PCT_CRPT_DRE-PE_2026-2027.pdf"
+    },
+    {
+      "titre": "SVT, Tle D, Devoir du 1er semestre (Lycée Lomé Port)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": "2024-2025",
+      "fichier": "epreuves/Devoir_SVT_Tle_D_2024-2025.docx"
+    },
+    {
+      "titre": "SVT, 1ere A4, Devoir du 1er semestre, décembre 2023 (Lycée Niamtougou, DRE Kara)",
+      "niveau": "1ere A4",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": "2023-2024",
+      "fichier": "epreuves/Devoir_1er_A_pdf.pdf"
+    },
+    {
+      "titre": "SVT, Tle D et Tle C4, Devoir surveillé du 1er semestre (Lycée Avédji Elavagnon)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Devoir",
+      "annee": "2024-2025",
+      "fichier": "epreuves/Devoir_semestre_1_SVT_TD_et_TC4__2024-2025.docx"
+    },
+    {
+      "titre": "SVT, 1ere D, Composition régionale du 1er semestre (DRE Plateaux-Ouest)",
+      "niveau": "1ere D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_PREMIERE_D.docx"
+    },
+    {
+      "titre": "SVT, 1ere C4, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "1ere C4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_1C4_CRPS_25_PLE.docx"
+    },
+    {
+      "titre": "SVT, 1ere D, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "1ere D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_1D_CRPS_25_PLE.docx"
+    },
+    {
+      "titre": "SVT, 2nde A4, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "2nde A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_2nde_A4_CRPS_25_PLE.pdf"
+    },
+    {
+      "titre": "SVT, 2nde CD, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "2nde CD",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_2nde_CD_CRPS_25_PLE.pdf"
+    },
+    {
+      "titre": "SVT, Tle A4, Composition régionale du 1er semestre (DRE Plateaux-Est), avec corrigé proposé",
+      "niveau": "Tle A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_TA4_CRPS_PLE.pdf",
+      "corrige": "epreuves/SVT_TA4_CORRIGE_CRPS_24_25_PLE.docx"
+    },
+    {
+      "titre": "SVT, Tle C4, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "Tle C4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_TC4_CRPS_PLE.pdf"
+    },
+    {
+      "titre": "SVT, Tle D, Composition régionale du 1er semestre (DRE Plateaux-Est)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/SVT_Sujet_TD_CRPS_25_PLE.docx"
+    },
+    {
+      "titre": "SVT, 1ere A4, Composition du 1er semestre (DRE Grand Lomé)",
+      "niveau": "1ere A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_1ere_A4.pdf"
+    },
+    {
+      "titre": "SVT, Tle A4, Composition du 1er semestre (DRE Grand Lomé)",
+      "niveau": "Tle A4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_TA4.pdf"
+    },
+    {
+      "titre": "SVT, Tle C4, Composition du 1er semestre (DRE Grand Lomé)",
+      "niveau": "Tle C4",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_TC4__.pdf"
+    },
+    {
+      "titre": "SVT, Tle D, Composition régionale du 1er semestre (DRE Savanes)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_TS.pdf"
+    },
+    {
+      "titre": "SVT, Tle D, Composition du 1er semestre (DRE Grand Lomé)",
+      "niveau": "Tle D",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2024-2025",
+      "fichier": "epreuves/CRPS_SVT_Tle_D_.pdf"
+    },
+    {
+      "titre": "ECM, 6e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "6e",
+      "matiere": "ECM",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT__SUJET_ECM_6e__2026-2027.docx"
+    },
+    {
+      "titre": "ECM, 5e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "5e",
+      "matiere": "ECM",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_ECM_5è_2026-2027.docx"
+    },
+    {
+      "titre": "ECM, 4e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "4e",
+      "matiere": "ECM",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_ECM_4è_2026-2027.docx"
+    },
+    {
+      "titre": "ECM, 3e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "ECM",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT__SUJET__ECM_3e__26-27.docx"
+    },
+    {
+      "titre": "Histoire-Géographie, 6e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "6e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT__SUJET__HG_6e__2026-2027.docx"
+    },
+    {
+      "titre": "Histoire-Géographie, 5e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "5e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_HG_5e_2026-2027.docx"
+    },
+    {
+      "titre": "Histoire-Géographie, 4e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "4e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_HG_4e_2026-2027.docx"
+    },
+    {
+      "titre": "Histoire-Géographie, 3e, Composition régionale du 1er trimestre (DRE Savanes)",
+      "niveau": "3e",
+      "matiere": "Histoire-Géographie",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT__SUJET__HG__3e__2026-2027.docx"
+    }
+  ]
 }
