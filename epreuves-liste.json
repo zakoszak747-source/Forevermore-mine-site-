@@ -616,6 +616,62 @@
       "type": "Composition",
       "annee": "2026-2027",
       "fichier": "epreuves/CRPT__SUJET__HG__3e__2026-2027.docx"
+    },
+    {
+      "titre": "Mathématiques, 6e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "6e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_MATHS_6è_DRE_PLO_2026_-_2027.pdf"
+    },
+    {
+      "titre": "Mathématiques, 5e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "5e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_MATHS_5è_DRE_PLO_2026_-_2027.pdf"
+    },
+    {
+      "titre": "Mathématiques, 4e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "4e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_MATHS_4e_2026-2027.pdf"
+    },
+    {
+      "titre": "Mathématiques, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "3e",
+      "matiere": "Mathématiques",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_MATHS_3è_DRE_PLO_2026_-_2027.pdf"
+    },
+    {
+      "titre": "SVT, 5e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "5e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_SVT_5e.pdf"
+    },
+    {
+      "titre": "SVT, 4e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "4e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_SVT_4e_2026-2026.pdf"
+    },
+    {
+      "titre": "SVT, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "3e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_SVT_3e_2026-2027.pdf"
     }
   ]
 }
