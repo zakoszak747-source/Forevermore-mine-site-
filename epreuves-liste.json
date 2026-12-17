@@ -672,6 +672,62 @@
       "type": "Composition",
       "annee": "2026-2027",
       "fichier": "epreuves/CRPT_DRE_PLO_SVT_3e_2026-2027.pdf"
+    },
+    {
+      "titre": "SVT, 4e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "4e",
+      "matiere": "SVT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_SVT_4e_2026-2027.pdf"
+    },
+    {
+      "titre": "PCT, 6e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "6e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_PCT_6e_2026-2027.pdf"
+    },
+    {
+      "titre": "PCT, 5e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "5e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_PCT_5e_2026-2027.pdf"
+    },
+    {
+      "titre": "PCT, 4e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "4e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_PCT_4e_2026-2027.pdf"
+    },
+    {
+      "titre": "PCT, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "3e",
+      "matiere": "PCT",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_PCT_3e_2026-2027.pdf"
+    },
+    {
+      "titre": "Anglais, 6e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "6e",
+      "matiere": "Anglais",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_ANG_6e_2026-2027.pdf"
+    },
+    {
+      "titre": "Anglais, 3e, Composition régionale du 1er trimestre (DRE Plateaux-Ouest)",
+      "niveau": "3e",
+      "matiere": "Anglais",
+      "type": "Composition",
+      "annee": "2026-2027",
+      "fichier": "epreuves/CRPT_DRE_PLO_ANG_3e_2026-2027.pdf"
     }
   ]
 }
